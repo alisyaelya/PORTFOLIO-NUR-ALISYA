@@ -1,0 +1,278 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nur Alisya Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+body{background:#0f172a;color:#fff;transition:0.3s}
+
+
+/* HEADER */
+header{
+position:fixed;width:100%;top:0;
+display:flex;justify-content:space-between;align-items:center;
+padding:20px 50px;background:#020617;z-index:1000
+}
+header h1{color:#38bdf8}
+nav a{margin-left:20px;color:white;text-decoration:none}
+
+.toggle{
+cursor:pointer;font-size:20px;margin-left:20px
+}
+
+section{padding:100px 50px}
+
+.hero{height:100vh;display:flex;align-items:center;justify-content:center;text-align:center}
+.hero h2{font-size:40px}
+
+.btn{
+margin-top:20px;padding:12px 25px;border:none;border-radius:8px;
+background:#38bdf8;color:black;cursor:pointer
+}
+
+.btn:hover{
+transform:scale(1.05);
+box-shadow:0 0 10px #38bdf8;
+}
+
+.card{
+display:block;
+text-decoration:none;
+color:inherit;
+}
+
+.card{
+background:#1e293b;padding:20px;border-radius:15px;
+transition:0.3s
+}
+.card:hover{transform:translateY(-10px)}
+
+.card p{
+font-size:14px;
+margin-top:5px;
+color:#cbd5f5;
+}
+
+.projects{
+display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px
+}
+
+.projects img{width:100%;border-radius:10px}
+
+/* SLIDESHOW */
+.slideshow img{width:100%;border-radius:10px}
+
+.hidden{opacity:0;transform:translateY(40px);transition:1s}
+.show{opacity:1;transform:translateY(0)}
+
+/* CONTACT*/
+.icons a{
+margin-right:15px;
+font-size:24px;
+color:white;
+transition:0.3s;
+}
+
+.icons a:hover{
+color:#38bdf8;
+transform:scale(1.2);
+}
+
+/* FORM */
+form input, form textarea{
+width:100%;margin:10px 0;padding:10px;border-radius:8px;border:none
+}
+
+/* MODAL */
+.modal{display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.7);justify-content:center;align-items:center}
+.modal-content{background:#1e293b;padding:30px;border-radius:15px;width:90%;max-width:500px}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>PORTFOLIO</h1>
+<nav>
+<a href="#about">About</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+<a href="#experience">Experience</a>
+<a href="#activities">Activities</a>
+</nav>
+</header>
+
+<section class="hero">
+<div>
+<h2 id="typing"></h2>
+<p>UI/UX Designer | Digital Multimedia Designer | Game Developer</p>
+<a href="cv_Nur Alisya.pdf" download><button class="btn">Download CV</button></a>
+</div>
+</section>
+
+<section id="about" class="hidden">
+<h2>About Me</h2>
+<div class="card">
+<p>I am a Computer Science (Multimedia Computing) graduate with a strong passion for UI/UX design, mobile application development, and interactive digital experiences.
+</p><br>
+<p>I have hands-on experience in developing educational applications, designing user-friendly interfaces, and creating multimedia content through academic projects and industry internship. My Final Year Project, “Numeracy Adventure,” is a game-based learning application for preschool children with speech delays, where I achieved significant improvements in number recognition and verbal engagement through user-centered design and testing.
+During my internship at Pusat Transformasi Digital (PTD) Kesihatan, USM, I produced multimedia content, improved communication workflows, and collaborated with cross-functional teams to deliver high-quality results under tight deadlines. Skilled in Construct 3, Android Studio, Figma, Adobe Illustrator, and Canva, with a strong foundation in UI/UX principles, user testing, and front-end development.</p>
+</div>
+</section>
+
+<section id="projects" class="hidden">
+<h2>Projects</h2>
+
+<div class="projects">
+
+<a href="ecommerce.html" class="card">
+<h3>E-Commerce Website : USM Merchandise</h3>
+<div class="slideshow">
+<img src="Homepage.png">
+</div>
+</a>
+
+<a href="multimedia.html" class="card">
+<h3>Digital Multimedia & UI Content Development</h3>
+<img src="UI.jpg">
+</a>
+
+<a href="numeracy.html" class="card">
+<h3>Pengembaraan Nombor: A Game-Based tool to Assist Teachers in Teaching Preschoolers with Speech Delays</h3>
+<img src="menu.jpg">
+</a>
+
+<a href="unity.html" class="card">
+<h3>Unity 3D Development Game : Story Garden</h3>
+<img src="VR-MENU1.jpg">
+</a>
+
+<a href="treasure.html" class="card">
+<h3>Treasure Adventure Booking Management System</h3>
+<img src="TH-MAIN.jpg">
+</a>
+
+<a href="games1.html" class="card">
+<h3>Block Blaster - AI Games</h3>
+<img src="main.jpg">
+</a>
+
+<a href="games2.html" class="card">
+<h3>Golden Escape - Maze Games</h3>
+<img src="main2.jpg">
+</a>
+
+<a href="games3.html" class="card">
+<h3>Trashtropolis: Smart City Game</h3>
+<img src="TR-MENU.jpg">
+</a>
+</section>
+
+
+<section id="experience" class="hidden">
+<h2>Experience</h2>
+
+<div class="projects">
+
+<a href="experience-ptd.html" class="card">
+<h3>Digital Multimedia Trainee (Internship)</h3>
+<p>Pusat Transformasi Digital (PTD) Kesihatan, USM</p>
+</a>
+
+<a href="experience-teacher.html" class="card">
+<h3>Part-Time Teacher</h3>
+<p>Prince Childcare Centre, USM (2022)</p>
+</a>
+
+</div>
+</section>
+
+
+<section id="activities" class="hidden">
+<h2>Extracurricular Activities</h2>
+
+<div class="projects">
+
+<a href="activity-stem.html" class="card">
+<h3>TikTok STEM Mascar</h3>
+<p>National Level - Penang Matriculation College</p>
+</a>
+
+<a href="activity-sports.html" class="card">
+<h3>Student Sports Committee</h3>
+<p>UiTM Jasin</p>
+</a>
+
+</div>
+</section>
+
+<section id="contact" class="hidden">
+<h2>Contact</h2>
+<br>
+
+<div class="card">
+
+<div class="icons">
+
+
+<!-- WHATSAPP -->
+<a href="https://wa.link/6i1312" target="_blank">
+<i class="fab fa-whatsapp"></i>
+</a>
+
+<!-- LINKEDIN -->
+<a href="https://linkedin.com/in/nuralisyaelya" target="_blank">
+<i class="fab fa-linkedin"></i>
+</a>
+
+</div>
+
+<br>
+
+<p>Email: alisyaelya@gmail.com</p>
+<p>Phone: +60 19-910 3279</p>
+
+</div>
+</section>
+
+<script>
+// DARK MODE
+function toggleMode(){
+ document.body.classList.toggle('light');
+}
+
+// TYPING
+const words=["Hello, I'm Alisya","UI/UX Designer", "Digital Multimedia Designer", "Game Developer"];
+let i=0,j=0,del=false;
+function type(){
+let txt=words[i];
+document.getElementById("typing").innerHTML=txt.substring(0,j);
+if(!del && j<txt.length){j++;}
+else if(del && j>0){j--;}
+else{del=!del;if(!del)i=(i+1)%words.length;}
+setTimeout(type,100);
+}
+type();
+
+// SCROLL
+const hidden=document.querySelectorAll('.hidden');
+window.addEventListener('scroll',()=>{
+hidden.forEach(el=>{
+if(el.getBoundingClientRect().top<window.innerHeight-100){
+el.classList.add('show');
+}
+});
+});
+
+
+</script>
+
+</body>
+</html>
